@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Tasks
+    </title>
+
+    <link rel="stylesheet"
+          href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>
+            StudyHub
+        </h2>
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="notes.html">
+                    Notes
+                </a>
+            </li>
+
+            <li>
+                <a href="tasks.html">
+                    Tasks
+                </a>
+            </li>
+
+            <li>
+                <a href="timer.html">
+                    Study Timer
+                </a>
+            </li>
+
+            <li>
+
+                <button id="logout-btn"
+                        class="logout-btn">
+
+                    Logout
+
+                </button>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="main">
+
+        <div class="top-bar">
+
+            <div>
+
+                <h1>
+                    Task Manager 🚀
+                </h1>
+
+                <p>
+                    Organize your study workflow efficiently.
+                </p>
+
+            </div>
+
+            <button class="new-task-btn">
+
+                Productivity Mode
+
+            </button>
+
+        </div>
+
+
+        <div class="tasks-wrapper">
+
+            <!-- CREATE TASK -->
+
+            <div class="task-create-card">
+
+                <h2>
+                    Add New Task
+                </h2>
+
+                <div class="task-input-area">
+
+                    <input type="text"
+                           id="task-input"
+                           placeholder="Enter your task...">
+
+                    <button id="add-task-btn">
+
+                        Add Task
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- TASK LIST -->
+
+            <div class="task-list-card">
+
+                <div class="task-list-header">
+
+                    <h2>
+                        Today's Tasks
+                    </h2>
+
+                    <span>
+                        Stay Focused
+                    </span>
+
+                </div>
+
+                <div id="tasks-container">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script type="module"
+            src="./js/authCheck.js">
+    </script>
+
+    <script type="module"
+            src="./js/tasks.js">
+    </script>
+
+</body>
+
+</html>

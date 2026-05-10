@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Notes</title>
+
+    <link rel="stylesheet"
+          href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>
+            StudyHub
+        </h2>
+
+        <ul>
+
+            <li>
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="notes.html">
+                    Notes
+                </a>
+            </li>
+
+            <li>
+                <a href="tasks.html">
+                    Tasks
+                </a>
+            </li>
+
+            <li>
+                <a href="timer.html">
+                    Study Timer
+                </a>
+            </li>
+                <button id="logout-btn"
+                class="logout-btn">
+
+                Logout
+
+                </button>
+            
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- NOTES CONTENT -->
+
+    <div class="main">
+
+        <div class="notes-section">
+
+            <h2>
+                My Notes
+            </h2>
+
+            <textarea id="note-input"
+                      placeholder="Write your notes here...">
+
+            </textarea>
+
+            <button id="add-note-btn">
+                Add Note
+            </button>
+
+            <div id="notes-container">
+
+            </div>
+
+        </div>
+
+    </div>
+    <script type="module"
+        src="./js/authCheck.js">
+
+    </script>
+
+    <script type="module"
+            src="./js/notes.js">
+
+    </script>
+
+</body>
+
+</html>
